@@ -158,7 +158,7 @@ A consolidated software and parameter list will be provided with the final repos
 
 The whole-genome SNP dataset used in this study, including the compressed VCF file (`ew.final.asp_48_popgen.vcf.gz`) and its corresponding tabix index (`ew.final.asp_48_popgen.vcf.gz.tbi`), is publicly available on Zenodo:
 
-**DOI:** [https://doi.org/10.5281/zenodo.24642793](https://doi.org/10.5281/zenodo.24642793)
+**DOI:** [https://doi.org/10.5281/zenodo.24646161](https://doi.org/10.5281/zenodo.24646161)
 
 The dataset comprises whole-genome variant information from 48 earthworm individuals, including 45 *Amynthas aspergillum* individuals and three individuals excluded from downstream population genomic analyses of this species.
 
