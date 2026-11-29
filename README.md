@@ -147,7 +147,6 @@ In general, the recommended workflow is:
 2. Run the corresponding analysis scripts in the `scripts/` directory when reproducing upstream genomic analyses.
 3. Use the figure-specific scripts in `Figure_1/`–`Figure_4/` to generate the corresponding figures from the provided datasets and analysis outputs.
 
-**Note:** Some scripts require external software, reference genomes, genomic data files, or intermediate results that are not included in this repository. Please check the input paths and software dependencies in each script before execution. The repository does not necessarily contain all raw sequencing data or every intermediate file generated during the original analyses.
 
 ## Software and Parameters
 
