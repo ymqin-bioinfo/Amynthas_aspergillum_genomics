@@ -1,0 +1,21 @@
+[PARAMETERS]
+//#isInt? #name      #dist.   #min      #max      #status
+1  NPOP0        unif     10000     1000000   output
+1  NPOP1        unif     150000    600000    output   // SMC++ 291k -> 给 15w-60w 范围
+1  NPOP2        unif     10000     250000    output   // SMC++ 90k -> 给 1w-25w 范围
+1  NPOP3        unif     10000     200000    output   // SMC++ 65k -> 给 1w-20w 范围
+1  N_ANC        unif     10000     1000000   output
+
+1  TDIV1        unif     100000    1500000   output
+1  T_DEL1       unif     10000     1000000   hide
+1  T_DEL2       unif     35000000  50000000  hide
+
+0  M13          logunif  1e-8      1e-3      output
+0  M31          logunif  1e-8      1e-3      output
+
+[RULES]
+
+[COMPLEX PARAMETERS]
+1  TDIV2        = TDIV1 + T_DEL1         output
+1  TDIV3        = TDIV2 + T_DEL2         output
+0  RESIZE_ANC   = N_ANC/NPOP1            hide
