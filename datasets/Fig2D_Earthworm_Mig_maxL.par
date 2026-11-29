@@ -1,0 +1,40 @@
+//Parameters for the coalescence simulation program : fastsimcoal.exe
+4 samples to simulate :
+//Population effective sizes (number of genes)
+1234186
+4392668
+901526
+223703
+//Sample sizes
+4
+18
+28
+34
+//Growth rates
+0
+0
+0
+0
+//Number of migration matrices : 2
+2
+//Matrix 0
+0 0 0 0
+0 0 0 4.315044300504920e-08
+0 0 0 0
+0 1.084797964142248e-05 0 0
+//Matrix 1
+0 0 0 0
+0 0 0 0
+0 0 0 0
+0 0 0 0
+//Historical events: time, source, sink, migrants, new size, new growth, matrix index
+3 historical events
+102841 3 2 1 1 0 1
+138057 2 1 1 1 0 1
+35580028 1 0 1 6.138429100300753e-02 0 1
+//Number of independent loci [chromosome]
+2000000 0
+//Per chromosome: Number of linkage blocks
+1
+//per Block: data type, num loci, rec. rate and mut rate
+FREQ 1 0 1.18e-9 OUTEXP

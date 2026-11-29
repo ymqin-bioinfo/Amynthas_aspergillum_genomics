@@ -1,0 +1,5 @@
+branch	branch_descendants	OutGroup	Group1	Group2	Group3
+b2	Group1	nan	nan	nan	nan
+b3	Group2,Group3	nan	nan	nan	nan
+b4	Group2	nan	0	nan	nan
+b5	Group3	nan	0.318521	nan	nan
